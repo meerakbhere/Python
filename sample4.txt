@@ -1,0 +1,16 @@
+#Write a program to find the length of longest sub string of a given string which contains exactly k unique characters.
+inStr =input('enter a string:')
+K=int(input("enter the constraint:"))
+i,j=0,1
+result=0
+
+while i<len(inStr) and j<=len(str) and i<=j:
+    UC =len(set(inStr[i:j]))
+    if UC==K:
+        result=max(result,len(inStr[i:j]))
+        j+=1
+    elif UC < K:
+        j+=1
+    else:
+        i+=1
+print(result)

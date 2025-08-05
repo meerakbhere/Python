@@ -1,0 +1,13 @@
+#Given a list of numbers from 0 to n-1, with n elements, exactly one element is missing.
+#Determine the missing element.
+#Input: 5 3 0 1 2 , Output: 4
+s = list(map(int, input().split()))
+s.sort()
+n =(s[len(s)-1])
+s1 = 0
+s2= 0
+for i in range(n+1):
+    s1+=i
+for i in s:
+    s2+=i
+print(abs(s2-s1))

@@ -1,0 +1,22 @@
+#Count the number of valleys. 
+#You are given a string that represent steps in combination of U and D characters.
+#U represents to take a step up in level. 
+#D represents to take a step down in level.
+
+#You always start at sea level.
+#A valley is a dip from sea level and back to sea level.
+#Input: UUDDDDUDUU,Output = 1
+def solution(steps):
+    level=0
+    valleys=0
+    for step in steps:
+        if step=='U':
+            level+=1
+        else:
+            level-=1
+
+        if level==0 and step=='U':
+            valleys +=1
+    return(valleys)
+steps = input()
+print(solution(steps))

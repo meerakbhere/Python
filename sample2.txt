@@ -1,0 +1,12 @@
+#Given a list of numbers from 0 to n-1, for n+1 elements in a list, exactly one element is duplicated. 
+#determine the duplicated number.
+#Input: 4 3 0 1 2 4, Output: 4
+s = list(map(int, input().split()))
+l = []
+
+for i in range(len(s)):
+    
+    for j in range(i+1,len(s)):
+        if s[i] == s[j]:
+            l.append(s[i])
+print(l[0])
